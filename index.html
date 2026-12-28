@@ -3,216 +3,101 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>فروج فتاح — طلبات بابا عمرو</title><link rel="icon" type="image/jpeg" href="image_84b2022c.jpg">
-<link rel="apple-touch-icon" href="image_84b2022c.jpg">
-
-<meta property="og:title" content="فروج فتاح — طلبات مباشرة">
-<meta property="og:description" content="بابا عمرو، حمص — طلب سريع عبر واتساب ودفع شام كاش">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://h57029025-glitch.github.io/fatah-orders">
-<meta property="og:image" content="https://h57029025-glitch.github.io/fatah-orders/image_84b2022c.jpg">
- 
+  <title>فروج فتاح</title>
   <style>
-    :root {
-      --bg: #0f0f10;
-      --card: #1a1917;
-      --gold: #d4af37;
-      --gold-soft: #f3d97d;
-      --text: #f7f5f0;
-      --muted: #b8b2a6;
-      --accent: #b91c1c;
-      --border: rgba(212, 175, 55, 0.28);
-    }
-    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      padding: 16px;
-    }
-    .container {
-      max-width: 540px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px;
-      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
-    }
-    h1 {
-      margin: 0;
-      font-size: 1.55rem;
-      color: var(--gold);
-      text-align: center;
-    }
-    .sub {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin: 6px 0 18px;
-    }
-    .section {
-      margin-bottom: 16px;
-      padding-top: 12px;
-      border-top: 1px solid rgba(255,255,255,0.08);
-    }
-    .section-title {
-      font-weight: 700;
-      color: var(--gold-soft);
-      margin-bottom: 10px;
-      font-size: 1rem;
-    }
-    .item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.07);
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-bottom: 8px;
-    }
-    .item-info { font-size: 0.95rem; }
-    .item-price { color: var(--gold); font-size: 0.85rem; }
-    .qty-box { display: flex; align-items: center; gap: 8px; }
-    .qty-btn {
-      width: 30px; height: 30px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #252320;
-      color: var(--gold);
-      font-size: 1.1rem;
-      cursor: pointer;
-    }
-    select, input, textarea {
-      width: 100%;
-      background: #121110;
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 0.95rem;
-      margin-bottom: 10px;
-    }
-    .shamcash-box {
-      display: none;
-      background: rgba(212, 175, 55, 0.08);
-      border: 1px dashed var(--gold);
-      border-radius: 12px;
-      padding: 12px;
-      margin-bottom: 10px;
-      font-size: 0.9rem;
-      word-break: break-all;
-    }
-    .copy-btn {
-      margin-top: 8px;
-      background: #2a2619;
-      color: var(--gold-soft);
-      border: 1px solid var(--gold);
-      border-radius: 8px;
-      padding: 7px 12px;
-      cursor: pointer;
-      font-size: 0.88rem;
-    }
-    .summary {
-      background: rgba(255,255,255,0.04);
-      border-radius: 12px;
-      padding: 12px;
-      margin-bottom: 14px;
-      line-height: 1.8;
-      font-size: 0.95rem;
-    }
-    .total { color: var(--gold); font-weight: 800; font-size: 1.08rem; }
-    .submit-btn {
-      width: 100%;
-      padding: 14px;
-      border: none;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #16a34a, #15803d);
-      color: #fff;
-      font-size: 1.05rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .badge {
-      display: inline-block;
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.78rem;
-      padding: 2px 8px;
-      border-radius: 999px;
-      margin-right: 6px;
-    }
+    :root { --bg:#0f0f10; --card:#1a1917; --gold:#d4af37; --red:#9b1c1c; --green:#1f8f46; --muted:#b8b2a6; --text:#f7f5f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); padding:14px; }
+    .box { max-width:640px; margin:0 auto; background:var(--card); border:1px solid rgba(212,175,55,.28); border-radius:16px; padding:18px; }
+    .head { text-align:center; margin-bottom:16px; }
+    .head h1 { margin:0 0 6px; color:var(--gold); font-size:28px; }
+    .sub { color:var(--muted); font-size:13px; display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; }
+    .badge { background:var(--red); color:#fff; padding:3px 10px; border-radius:999px; font-size:12px; font-weight:700; }
+    h3 { margin:18px 0 10px; font-size:16px; border-bottom:1px solid rgba(255,255,255,.08); padding-bottom:6px; }
+    .item { display:flex; align-items:center; justify-content:space-between; gap:10px; background:#141312; border:1px solid rgba(255,255,255,.08); padding:10px; border-radius:12px; margin-bottom:10px; }
+    .item-left { display:flex; align-items:center; gap:10px; min-width:0; }
+    .item-img { width:58px; height:58px; object-fit:cover; border-radius:10px; flex-shrink:0; background:#24221f; }
+    .item-price { color:var(--muted); font-size:12px; margin-top:3px; }
+    .qty-box { display:flex; align-items:center; gap:8px; flex-shrink:0; }
+    .qty-btn { width:32px; height:32px; border-radius:8px; border:1px solid var(--gold); background:transparent; color:var(--text); font-size:18px; cursor:pointer; }
+    .field { width:100%; padding:12px; margin-bottom:10px; border-radius:10px; border:1px solid rgba(255,255,255,.16); background:#121110; color:var(--text); font-size:14px; }
+    .sham-box { background:#141312; border:1px dashed rgba(212,175,55,.55); border-radius:10px; padding:10px 12px; margin-bottom:10px; font-size:13px; color:var(--gold); word-break:break-all; }
+    .summary { background:#121110; border-radius:10px; padding:10px 12px; color:var(--muted); font-size:13px; margin:8px 0 12px; min-height:20px; }
+    .submit-btn { width:100%; padding:14px; border:none; border-radius:12px; background:var(--green); color:#fff; font-weight:700; font-size:16px; cursor:pointer; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>فروج فتاح</h1>
-    <div class="sub">بإشراف خالد فتاح — بابا عمرو، حمص <span class="badge">واتساب مباشر</span></div>
-
-    <div class="section">
-      <div class="section-title">1. اختر الأصناف والكميات</div>
-      <div id="menu"></div>
-    </div>
-
-    <div class="section">
-      <div class="section-title">2. منطقة التوصيل</div>
-      <select id="zone" onchange="renderSummary()">
-        <option value="near|قريب (داخل بابا عمرو)|0">قريب — داخل بابا عمرو</option>
-        <option value="mid|متوسط (الأحياء المجاورة)|0">متوسط — الأحياء المجاورة</option>
-        <option value="far|بعيد (أطراف حمص)|0">بعيد — أطراف حمص</option>
-      </select>
-      <input id="address" type="text" placeholder="العنوان التفصيلي أو أقرب معلم" />
-      <input id="customerName" type="text" placeholder="الاسم (اختياري)" />
-    </div>
-
-    <div class="section">
-      <div class="section-title">3. طريقة الدفع</div>
-      <select id="paymentMethod" onchange="toggleShamCash()">
-        <option value="كاش عند الاستلام">كاش عند الاستلام</option>
-        <option value="شام كاش">شام كاش (تحويل مسبق)</option>
-      </select>
-
-      <div id="shamcashBox" class="shamcash-box">
-        <div><strong>حساب شام كاش:</strong> <span id="shamcashCode">7e4d26203e63f96a7ec62110516a0b58</span></div>
-        <div style="color: var(--muted); margin-top: 4px;">بعد التحويل، أرسل صورة الإيصال على واتساب لتأكيد الطلب.</div>
-        <button type="button" class="copy-btn" onclick="copyShamCash()">نسخ حساب شام كاش</button>
+  <div class="box">
+    <div class="head">
+      <h1>فروج فتاح</h1>
+      <div class="sub">
+        <span>بإشراف خالد فتاح — بابا عمرو، حمص</span>
+        <span class="badge">واتساب مباشر</span>
       </div>
-
-      <textarea id="notes" rows="2" placeholder="ملاحظات التقطيع أو التنظيف (اختياري)"></textarea>
     </div>
 
-    <div class="summary" id="summary"></div>
+    <h3>1. اختر الأصناف والكميات</h3>
+    <div id="menu"></div>
+
+    <h3>2. منطقة التوصيل</h3>
+    <select id="zone" class="field">
+      <option value="قريب — داخل بابا عمرو">قريب — داخل بابا عمرو</option>
+      <option value="مناطق حمص المجاورة">مناطق حمص المجاورة</option>
+    </select>
+    <input id="address" class="field" placeholder="العنوان التفصيلي أو أقرب معلم" />
+    <input id="name" class="field" placeholder="الاسم (اختياري)" />
+
+    <h3>3. طريقة الدفع</h3>
+    <select id="payment" class="field" onchange="toggleShamBox()">
+      <option value="كاش عند الاستلام">كاش عند الاستلام</option>
+      <option value="شام كاش">شام كاش</option>
+    </select>
+    <div id="shamBox" class="sham-box" style="display:none;">
+      حساب شام كاش: 7e4d26203e63f96a7ec62110516a0b58
+    </div>
+    <textarea id="notes" class="field" rows="3" placeholder="ملاحظات التقطيع أو التنظيف (اختياري)"></textarea>
+
+    <div id="summary" class="summary"></div>
     <button type="button" class="submit-btn" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
   </div>
 
   <script>
     const WHATSAPP_NUMBER = "963935278340";
-    const items = [
-      { id: "live", name: "فروج حي", unit: "حبة / كغ", priceLabel: "حسب التسعيرة اليومية" },
-      { id: "clean", name: "فروج منظف كامل", unit: "حبة", priceLabel: "حسب التسعيرة اليومية" },
-      { id: "parts", name: "مقطّع (8 / 4 قطع)", unit: "صحن", priceLabel: "حسب التسعيرة اليومية" },
-      { id: "breast", name: "شرحات / صدور مسحّبة", unit: "كغ", priceLabel: "حسب التسعيرة اليومية" }
-        { id: "shish", name: "شيش ناعم", unit: "كغ", img: "FB_IMG_17984200.jpg" },
-  { id: "breast-boneless", name: "صدر كامل بلا عظم", unit: "كغ", img: "FB_IMG_17984201.jpg" },
-  { id: "thigh-rose", name: "فخاد كف وردة", unit: "كغ", img: "FB_IMG_17984202.jpg" },
-  { id: "liver", name: "سودة", unit: "كغ", img: "FB_IMG_17984203.jpg" },
+    const SHAM_CASH_ACCOUNT = "7e4d26203e63f96a7ec62110516a0b58";
 
+    const items = [
+      { id: "live", name: "فـروج حـي 🐓", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" },
+      { id: "shish", name: "شيش ناعم", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984200.jpg" },
+      { id: "breast", name: "صـدر دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984201.jpg" },
+      { id: "thigh-half", name: "فـخـاد نـص", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" },
+      { id: "thigh-rose", name: "كـف وردة", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984202.jpg" },
+      { id: "wings", name: "جـنـاحـات", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" },
+      { id: "liver", name: "سـودة دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984203.jpg" },
+      { id: "gizzards", name: "قـوانـص دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" }
     ];
+
     const qty = {};
     items.forEach(i => qty[i.id] = 0);
+
+    function toggleShamBox() {
+      const payment = document.getElementById("payment").value;
+      document.getElementById("shamBox").style.display = payment === "شام كاش" ? "block" : "none";
+    }
 
     function renderMenu() {
       const el = document.getElementById("menu");
       el.innerHTML = items.map(i => `
         <div class="item">
-          <div>
-            <div class="item-info"><strong>${i.name}</strong> <span style="color:var(--muted)">(${i.unit})</span></div>
-            <div class="item-price">${i.priceLabel}</div>
+          <div class="item-left">
+            ${i.img ? `<img src="${i.img}" alt="${i.name}" class="item-img">` : ""}
+            <div>
+              <strong>${i.name}</strong> <span style="color:var(--muted)">(${i.unit})</span>
+              <div class="item-price">${i.priceLabel}</div>
+            </div>
           </div>
           <div class="qty-box">
             <button type="button" class="qty-btn" onclick="changeQty('${i.id}', -1)">-</button>
-            <span id="q-${i.id}">0</span>
+            <span id="q-${i.id}">${qty[i.id]}</span>
             <button type="button" class="qty-btn" onclick="changeQty('${i.id}', 1)">+</button>
           </div>
         </div>
@@ -222,34 +107,17 @@
 
     function changeQty(id, delta) {
       qty[id] = Math.max(0, (qty[id] || 0) + delta);
-      document.getElementById("q-" + id).textContent = qty[id];
+      const span = document.getElementById("q-" + id);
+      if (span) span.textContent = qty[id];
       renderSummary();
-    }
-
-    function toggleShamCash() {
-      const method = document.getElementById("paymentMethod").value;
-      document.getElementById("shamcashBox").style.display = method === "شام كاش" ? "block" : "none";
-    }
-
-    function copyShamCash() {
-      const code = document.getElementById("shamcashCode").textContent.trim();
-      navigator.clipboard?.writeText(code);
-      alert("تم نسخ حساب شام كاش: " + code);
     }
 
     function renderSummary() {
       const selected = items.filter(i => qty[i.id] > 0);
-      const zoneText = document.getElementById("zone").value.split("|")[1];
-      const summary = document.getElementById("summary");
-      if (!selected.length) {
-        summary.innerHTML = `<div>لم تختر أي صنف بعد.</div><div><strong>التوصيل:</strong> ${zoneText}</div>`;
-        return;
-      }
-      summary.innerHTML = `
-        <div><strong>الأصناف المختارة:</strong> ${selected.map(i => `${i.name} (${qty[i.id]})`).join("، ")}</div>
-        <div><strong>التوصيل:</strong> ${zoneText}</div>
-        <div class="total">السعر يُؤكّد مع المحل قبل التجهيز</div>
-      `;
+      const el = document.getElementById("summary");
+      el.textContent = selected.length
+        ? "الأصناف المختارة: " + selected.map(i => `${i.name} (${qty[i.id]} ${i.unit})`).join("، ")
+        : "لم يتم اختيار أصناف بعد.";
     }
 
     function sendOrder() {
@@ -258,33 +126,31 @@
         alert("اختر صنفاً واحداً على الأقل.");
         return;
       }
-      const zoneText = document.getElementById("zone").value.split("|")[1];
-      const address = document.getElementById("address").value.trim() || "غير محدد";
-      const name = document.getElementById("customerName").value.trim() || "زبون";
-      const payment = document.getElementById("paymentMethod").value;
-      const shamCode = document.getElementById("shamcashCode").textContent.trim();
+      const zone = document.getElementById("zone").value;
+      const address = document.getElementById("address").value.trim();
+      const name = document.getElementById("name").value.trim();
+      const payment = document.getElementById("payment").value;
       const notes = document.getElementById("notes").value.trim();
 
-      let lines = [
+      const lines = [
         "طلب جديد — فروج فتاح",
-        `الاسم: ${name}`,
+        name ? `الاسم: ${name}` : "",
         "الأصناف:",
-        ...selected.map(i => `- ${i.name}: ${qty[i.id]}`),
-        `منطقة التوصيل: ${zoneText}`,
-        `العنوان: ${address}`,
-        `طريقة الدفع: ${payment}`
-      ];
-      if (payment === "شام كاش") {
-        lines.push(`حساب شام كاش للتحويل: ${shamCode}`);
-        lines.push("ملاحظة: سأرسل صورة الإيصال هنا.");
-      }
-      if (notes) lines.push(`ملاحظات: ${notes}`);
+        ...selected.map(i => `- ${i.name}: ${qty[i.id]} ${i.unit}`),
+        `منطقة التوصيل: ${zone}`,
+        address ? `العنوان: ${address}` : "",
+        `طريقة الدفع: ${payment}`,
+        payment === "شام كاش" ? `حساب شام كاش: ${SHAM_CASH_ACCOUNT}` : "",
+        payment === "شام كاش" ? "سأرسل صورة الإيصال هنا" : "",
+        notes ? `ملاحظات: ${notes}` : ""
+      ].filter(Boolean);
 
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
       window.open(url, "_blank");
     }
 
     renderMenu();
+    toggleShamBox();
   </script>
 </body>
 </html>
