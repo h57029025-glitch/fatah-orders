@@ -5,60 +5,198 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>فروج فتاح</title>
   <style>
-    :root { --bg:#0f0f10; --card:#1a1917; --gold:#d4af37; --red:#9b1c1c; --green:#1f8f46; --muted:#b8b2a6; --text:#f7f5f0; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); padding:14px; }
-    .box { max-width:640px; margin:0 auto; background:var(--card); border:1px solid rgba(212,175,55,.28); border-radius:16px; padding:18px; }
-    .head { text-align:center; margin-bottom:16px; }
-    .head h1 { margin:0 0 6px; color:var(--gold); font-size:28px; }
-    .sub { color:var(--muted); font-size:13px; display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; }
-    .badge { background:var(--red); color:#fff; padding:3px 10px; border-radius:999px; font-size:12px; font-weight:700; }
-    h3 { margin:18px 0 10px; font-size:16px; border-bottom:1px solid rgba(255,255,255,.08); padding-bottom:6px; }
-    .item { display:flex; align-items:center; justify-content:space-between; gap:10px; background:#141312; border:1px solid rgba(255,255,255,.08); padding:10px; border-radius:12px; margin-bottom:10px; }
-    .item-left { display:flex; align-items:center; gap:10px; min-width:0; }
-    .item-img { width:58px; height:58px; object-fit:cover; border-radius:10px; flex-shrink:0; background:#24221f; }
-    .item-price { color:var(--muted); font-size:12px; margin-top:3px; }
-    .qty-box { display:flex; align-items:center; gap:8px; flex-shrink:0; }
-    .qty-btn { width:32px; height:32px; border-radius:8px; border:1px solid var(--gold); background:transparent; color:var(--text); font-size:18px; cursor:pointer; }
-    .field { width:100%; padding:12px; margin-bottom:10px; border-radius:10px; border:1px solid rgba(255,255,255,.16); background:#121110; color:var(--text); font-size:14px; }
-    .sham-box { background:#141312; border:1px dashed rgba(212,175,55,.55); border-radius:10px; padding:10px 12px; margin-bottom:10px; font-size:13px; color:var(--gold); word-break:break-all; }
-    .summary { background:#121110; border-radius:10px; padding:10px 12px; color:var(--muted); font-size:13px; margin:8px 0 12px; min-height:20px; }
-    .submit-btn { width:100%; padding:14px; border:none; border-radius:12px; background:var(--green); color:#fff; font-weight:700; font-size:16px; cursor:pointer; }
+    :root {
+      --bg: #0f0f10;
+      --card: #1a1917;
+      --gold: #d4af37;
+      --red: #b91c1c;
+      --text: #f5f5f4;
+      --muted: #a8a29e;
+      --border: #2e2a24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .box {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 18px 14px 36px;
+    }
+    .head {
+      text-align: center;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+    }
+    .head h1 {
+      margin: 0 0 6px;
+      color: var(--gold);
+      font-size: 26px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--red);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+    h3 {
+      margin: 18px 0 10px;
+      font-size: 16px;
+      color: var(--gold);
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .item-img {
+      width: 58px;
+      height: 58px;
+      border-radius: 10px;
+      object-fit: cover;
+      background: #262420;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+    }
+    .item-title {
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .item-price {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 3px;
+    }
+    .qty-box {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .qty-box button {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #262420;
+      color: var(--gold);
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .qty-box span {
+      min-width: 24px;
+      text-align: center;
+      font-weight: 700;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 14px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #121214;
+      color: var(--text);
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    .sham-box {
+      display: none;
+      background: #221d12;
+      border: 1px solid var(--gold);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+    .summary {
+      background: #141416;
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 12px;
+      white-space: pre-line;
+    }
+    .submit-btn {
+      width: 100%;
+      padding: 13px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--gold);
+      color: #111;
+      font-weight: 800;
+      font-size: 15px;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
   <div class="box">
     <div class="head">
       <h1>فروج فتاح</h1>
-      <div class="sub">
-        <span>بإشراف خالد فتاح — بابا عمرو، حمص</span>
-        <span class="badge">واتساب مباشر</span>
-      </div>
+      <div class="sub">باباعمرو - حمص • طلب مباشر عبر واتساب</div>
+      <div class="badge">توصيل حسب المسافة</div>
     </div>
 
-    <h3>1. اختر الأصناف والكميات</h3>
+    <h3>الأصناف المتوفرة</h3>
     <div id="menu"></div>
 
-    <h3>2. منطقة التوصيل</h3>
-    <select id="zone" class="field">
-      <option value="قريب — داخل بابا عمرو">قريب — داخل بابا عمرو</option>
-      <option value="مناطق حمص المجاورة">مناطق حمص المجاورة</option>
-    </select>
-    <input id="address" class="field" placeholder="العنوان التفصيلي أو أقرب معلم" />
-    <input id="name" class="field" placeholder="الاسم (اختياري)" />
+    <div class="panel">
+      <label for="customerName">الاسم</label>
+      <input id="customerName" type="text" placeholder="اكتب اسمك" />
 
-    <h3>3. طريقة الدفع</h3>
-    <select id="payment" class="field" onchange="toggleShamBox()">
-      <option value="كاش عند الاستلام">كاش عند الاستلام</option>
-      <option value="شام كاش">شام كاش</option>
-    </select>
-    <div id="shamBox" class="sham-box" style="display:none;">
-      حساب شام كاش: 7e4d26203e63f96a7ec62110516a0b58
+      <label for="customerArea">العنوان / الحي</label>
+      <input id="customerArea" type="text" placeholder="مثال: باباعمرو" />
+
+      <label for="payment">طريقة الدفع</label>
+      <select id="payment" onchange="toggleShamBox()">
+        <option value="نقداً عند الاستلام">نقداً عند الاستلام</option>
+        <option value="شام كاش">شام كاش</option>
+      </select>
+
+      <div id="shamBox" class="sham-box">
+        حساب شام كاش: <strong id="shamAccountText"></strong>
+      </div>
+
+      <div id="summary" class="summary">اختر الأصناف لتجهيز ملخص الطلب.</div>
+      <button type="button" class="submit-btn" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
     </div>
-    <textarea id="notes" class="field" rows="3" placeholder="ملاحظات التقطيع أو التنظيف (اختياري)"></textarea>
-
-    <div id="summary" class="summary"></div>
-    <button type="button" class="submit-btn" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
   </div>
 
   <script>
@@ -66,22 +204,31 @@
     const SHAM_CASH_ACCOUNT = "7e4d26203e63f96a7ec62110516a0b58";
 
     const items = [
-      { id: "live", name: "فـروج حـي 🐓", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" },
-      { id: "shish", name: "شيش ناعم", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984200.jpg" },
-      { id: "breast", name: "صـدر دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984201.jpg" },
-      { id: "thigh-half", name: "فـخـاد نـص", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" },
-      { id: "thigh-rose", name: "كـف وردة", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984202.jpg" },
-      { id: "wings", name: "جـنـاحـات", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" },
-      { id: "liver", name: "سـودة دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_17984203.jpg" },
+      { id: "live", name: "فـروج حـي 🐓", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_1798420143356.jpg" },
+      { id: "shish", name: "شيش ناعم", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_1798420299599.jpg" },
+      { id: "breast", name: "صـدر دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_1798420363536.jpg" },
+      { id: "thigh-half", name: "فـخـاد نـص", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_1798420346739.jpg" },
+      { id: "thigh-rose", name: "كـف وردة", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_1798420367319.jpg" },
+      { id: "wings", name: "جـنـاحـات", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_1798420372201.jpg" },
+      { id: "liver", name: "سـودة دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "FB_IMG_1798420274978.jpg" },
       { id: "gizzards", name: "قـوانـص دجـاج", unit: "كغ", priceLabel: "حسب التسعيرة اليومية", img: "" }
     ];
 
     const qty = {};
     items.forEach(i => qty[i.id] = 0);
 
+    document.getElementById("shamAccountText").textContent = SHAM_CASH_ACCOUNT;
+
     function toggleShamBox() {
       const payment = document.getElementById("payment").value;
       document.getElementById("shamBox").style.display = payment === "شام كاش" ? "block" : "none";
+      updateSummary();
+    }
+
+    function changeQty(id, delta) {
+      qty[id] = Math.max(0, (qty[id] || 0) + delta);
+      renderMenu();
+      updateSummary();
     }
 
     function renderMenu() {
@@ -89,68 +236,62 @@
       el.innerHTML = items.map(i => `
         <div class="item">
           <div class="item-left">
-            ${i.img ? `<img src="${i.img}" alt="${i.name}" class="item-img">` : ""}
+            ${i.img ? `<img class="item-img" src="${i.img}" alt="${i.name}" loading="lazy" onerror="this.style.display='none'" />` : ""}
             <div>
-              <strong>${i.name}</strong> <span style="color:var(--muted)">(${i.unit})</span>
-              <div class="item-price">${i.priceLabel}</div>
+              <div class="item-title">${i.name}</div>
+              <div class="item-price">${i.priceLabel} / ${i.unit}</div>
             </div>
           </div>
           <div class="qty-box">
-            <button type="button" class="qty-btn" onclick="changeQty('${i.id}', -1)">-</button>
-            <span id="q-${i.id}">${qty[i.id]}</span>
-            <button type="button" class="qty-btn" onclick="changeQty('${i.id}', 1)">+</button>
+            <button type="button" onclick="changeQty('${i.id}', -1)">-</button>
+            <span>${qty[i.id]}</span>
+            <button type="button" onclick="changeQty('${i.id}', 1)">+</button>
           </div>
         </div>
       `).join("");
-      renderSummary();
     }
 
-    function changeQty(id, delta) {
-      qty[id] = Math.max(0, (qty[id] || 0) + delta);
-      const span = document.getElementById("q-" + id);
-      if (span) span.textContent = qty[id];
-      renderSummary();
+    function getSelectedLines() {
+      return items
+        .filter(i => qty[i.id] > 0)
+        .map(i => `- ${i.name}: ${qty[i.id]} ${i.unit}`);
     }
 
-    function renderSummary() {
-      const selected = items.filter(i => qty[i.id] > 0);
-      const el = document.getElementById("summary");
-      el.textContent = selected.length
-        ? "الأصناف المختارة: " + selected.map(i => `${i.name} (${qty[i.id]} ${i.unit})`).join("، ")
-        : "لم يتم اختيار أصناف بعد.";
+    function updateSummary() {
+      const lines = getSelectedLines();
+      const payment = document.getElementById("payment").value;
+      if (!lines.length) {
+        document.getElementById("summary").textContent = "اختر الأصناف لتجهيز ملخص الطلب.";
+        return;
+      }
+      let text = lines.join("\n") + `\nالدفع: ${payment}`;
+      if (payment === "شام كاش") {
+        text += `\nحساب شام كاش: ${SHAM_CASH_ACCOUNT}`;
+      }
+      document.getElementById("summary").textContent = text;
     }
 
     function sendOrder() {
-      const selected = items.filter(i => qty[i.id] > 0);
-      if (!selected.length) {
+      const lines = getSelectedLines();
+      if (!lines.length) {
         alert("اختر صنفاً واحداً على الأقل.");
         return;
       }
-      const zone = document.getElementById("zone").value;
-      const address = document.getElementById("address").value.trim();
-      const name = document.getElementById("name").value.trim();
+      const name = document.getElementById("customerName").value.trim() || "غير محدد";
+      const area = document.getElementById("customerArea").value.trim() || "غير محدد";
       const payment = document.getElementById("payment").value;
-      const notes = document.getElementById("notes").value.trim();
 
-      const lines = [
-        "طلب جديد — فروج فتاح",
-        name ? `الاسم: ${name}` : "",
-        "الأصناف:",
-        ...selected.map(i => `- ${i.name}: ${qty[i.id]} ${i.unit}`),
-        `منطقة التوصيل: ${zone}`,
-        address ? `العنوان: ${address}` : "",
-        `طريقة الدفع: ${payment}`,
-        payment === "شام كاش" ? `حساب شام كاش: ${SHAM_CASH_ACCOUNT}` : "",
-        payment === "شام كاش" ? "سأرسل صورة الإيصال هنا" : "",
-        notes ? `ملاحظات: ${notes}` : ""
-      ].filter(Boolean);
+      let msg = `طلب جديد - فروج فتاح\nالاسم: ${name}\nالعنوان: ${area}\n\n${lines.join("\n")}\nالدفع: ${payment}`;
+      if (payment === "شام كاش") {
+        msg += `\nحساب شام كاش: ${SHAM_CASH_ACCOUNT}`;
+      }
 
-      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
       window.open(url, "_blank");
     }
 
     renderMenu();
-    toggleShamBox();
+    updateSummary();
   </script>
 </body>
 </html>
